@@ -17,11 +17,11 @@ This repository is the orchestration layer for the software ecosystem. It does n
 
 ## Agent workflow
 
-1. Identify the task domain.
-2. Map the task to one or more projects.
-3. Use the main architect to create a plan.
-4. Delegate implementation, research, or testing to the appropriate specialist agent.
-5. Review outputs and keep the architecture docs aligned with the implementation.
+1. Identify the task given in the prompt but tracked in tasks.txt
+3. Map the task to one or more projects.
+4. Use the main architect to create a plan.
+5. Delegate implementation, research, or testing to the appropriate specialist agent.
+6. Review outputs and keep the architecture docs aligned with the implementation.
 
 ## Boundaries
 

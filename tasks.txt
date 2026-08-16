@@ -1,0 +1,10 @@
+Task-01: Clean up environemnt to make it more consistent with the actual folder layout.
+Task-02: CONTEXT-AUDIT-01 | Document loaded files before solutioning | Status: Open | Priority: Medium
+Summary: Record and make visible which files were already loaded before deciding on the solution.
+Loaded context before solutioning:
+- /home/istvan/workspace/tasks.txt
+- /home/istvan/workspace/AGENTS.md
+- /home/istvan/workspace/.github/instructions/architecture.instructions.md
+- /home/istvan/workspace/architecture/projects.md
+- /home/istvan/workspace directory structure (for workspace scope and repo boundaries)
+Acceptance: The user can see exactly which files were reviewed before implementation work began.
