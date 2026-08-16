@@ -1,0 +1,9 @@
+[2026-08-16] Initialized orchestration workspace repository at /home/istvan/workspace.
+- Created Git repo for the main workspace.
+- Added global AGENTS.md instructions.
+- Added main architecture agent definition at .github/agents/main-architect.agent.md.
+- Added shared architecture instruction file.
+- Added project registry doc at architecture/projects.md.
+- Added .gitignore to exclude large external data and local artifacts.
+
+Next step: add a VS Code workspace file and start defining project-repo boundaries.

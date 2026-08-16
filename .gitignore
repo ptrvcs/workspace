@@ -1,0 +1,14 @@
+# Local environment and generated artifacts
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+*.log
+
+# Large external data should stay outside the workspace
+/data/
+/home/istvan/data/
