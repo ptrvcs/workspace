@@ -1,0 +1,32 @@
+{
+  "folders": [
+    {
+      "name": "workspace-orchestrator",
+      "path": "/home/istvan/workspace"
+    },
+    {
+      "name": "projects",
+      "path": "/home/istvan/projects"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.git": true,
+      "**/.venv": true,
+      "**/__pycache__": true,
+      "**/node_modules": true,
+      "**/data": true,
+      "**/Music": true,
+      "**/Videos": true,
+      "**/Downloads": true
+    },
+    "search.exclude": {
+      "/home/istvan/data": true,
+      "/home/istvan/Downloads": true,
+      "/home/istvan/Pictures": true,
+      "/home/istvan/Videos": true,
+      "/home/istvan/.cache": true
+    },
+    "git.enabled": true
+  }
+}
