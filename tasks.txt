@@ -1,10 +1,21 @@
 Task-01: Clean up environemnt to make it more consistent with the actual folder layout.
+Task-03: Create and initialize the music_player product repository. | Status: Open | Priority: Medium
+Summary: The independent repository at /home/istvan/projects/music_player is wired into the orchestration workspace. Choose and initialize its application framework in a project-local follow-up task.
 Task-02: CONTEXT-AUDIT-01 | Document loaded files before solutioning | Status: Open | Priority: Medium
-Summary: Record and make visible which files were already loaded before deciding on the solution.
+Summary: Record and make visible which files were already loaded before deciding on the solution, including why each one mattered.
+Explicit trace rule for file selection:
+- Do not infer linkage from intuition, naming patterns, or a "looks related" assumption.
+- Only treat a file as relevant when it is directly named by the repo rules, structure, or explicit project metadata.
+- Use evidence-based tracing: read the source file that defines scope, then read the next file whose purpose is explicitly stated in that scope.
 Loaded context before solutioning:
 - /home/istvan/workspace/tasks.txt
+  Reason: This is the active task ledger. It establishes the current work item and any existing task state before proposing a new direction.
 - /home/istvan/workspace/AGENTS.md
-- /home/istvan/workspace/.github/instructions/architecture.instructions.md
+  Reason: This is the source-of-truth for the orchestration repo. It explicitly defines the repository scope, workflow, and the fact that this workspace tracks architecture and project coordination metadata.
 - /home/istvan/workspace/architecture/projects.md
-- /home/istvan/workspace directory structure (for workspace scope and repo boundaries)
-Acceptance: The user can see exactly which files were reviewed before implementation work began.
+  Reason: This file is explicitly identified as the project registry for the orchestrator repository. Its own heading states that it defines the known software ecosystem and project scope for the orchestration workspace.
+- /home/istvan/workspace/.github/instructions/architecture.instructions.md
+  Reason: This file is part of the repo-level architecture instructions and explicitly governs behavior for architecture-level planning, scope boundaries, and project-local vs orchestration-level routing.
+- /home/istvan/workspace directory structure
+  Reason: This provides the current visible layout and confirms the repo boundary and project placement before any solutioning work begins.
+Acceptance: The user can see exactly which files were reviewed before implementation work began and the trace is evidence-based rather than inferred or guessed.

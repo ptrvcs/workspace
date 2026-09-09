@@ -5,8 +5,12 @@
       "path": "/home/istvan/workspace"
     },
     {
-      "name": "projects",
-      "path": "/home/istvan/projects"
+      "name": "projects/home_color_system",
+      "path": "../projects/home_color_system"
+      },
+      {
+        "name": "projects/music_player",
+        "path": "../projects/music_player"
     }
   ],
   "settings": {

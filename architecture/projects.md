@@ -26,6 +26,12 @@ Project repositories should live outside this repo, typically under `/home/istva
 - Purpose: visual / lighting control project
 - Notes: Keep project specifics isolated from the orchestration repo.
 
+#### music_player
+- Status: planned
+- Repository: `/home/istvan/projects/music_player`
+- Purpose: music-player product
+- Notes: Keep implementation and framework choices in this project; select its stack during project initialization.
+
 ## Rule
 
 The orchestrator repo tracks ecosystem context. It does not replace a project's own repository history, source tree, or CI configuration.
