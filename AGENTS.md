@@ -17,7 +17,7 @@ This repository is the orchestration layer for the software ecosystem. It does n
 
 ## Agent workflow
 
-1. Identify the task given in the prompt but tracked in tasks.txt
+1. Identify the task given in the prompt but tracked in todo.md
 3. Map the task to one or more projects.
 4. Use the main architect to create a plan.
 5. Delegate implementation, research, or testing to the appropriate specialist agent.

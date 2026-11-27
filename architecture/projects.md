@@ -27,10 +27,10 @@ Project repositories should live outside this repo, typically under `/home/istva
 - Notes: Keep project specifics isolated from the orchestration repo.
 
 #### music_player
-- Status: planned
+- Status: active
 - Repository: `/home/istvan/projects/music_player`
 - Purpose: music-player product
-- Notes: Keep implementation and framework choices in this project; select its stack during project initialization.
+- Notes: Dependency-free Python localhost server with a browser UI; full AIFF/AIF playback depends on browser codec support.
 
 ## Rule
 
