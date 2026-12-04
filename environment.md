@@ -22,7 +22,7 @@ Notes:
 - No NVIDIA GPU is present. NVIDIA utility/firmware packages (525, 535, 580) are installed but inactive; do not remove them based on this inventory.
 - `vulkaninfo` warns that the DZN ICD is skipped; this does not affect the RADV path.
 - No Vulkan/Mesa override variables are set (`VK_ICD_FILENAMES`, `VK_DRIVER_FILES`, `VK_LAYER_PATH`, `MESA_VK_DEVICE_SELECT`, `DRI_PRIME`, `__NV_PRIME_RENDER_OFFLOAD`, `__GLX_VENDOR_LIBRARY_NAME`).
-- Related: the Ableton Wine Staging prefix is documented in [architecture/home-studio-experiment.md](architecture/home-studio-experiment.md).
+- Related: the Ableton Wine Staging prefix is documented in [architecture/home-studio.md](architecture/home-studio.md).
 
 ## Workspace devcontainer
 
