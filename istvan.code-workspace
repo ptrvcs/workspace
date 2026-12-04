@@ -2,15 +2,15 @@
   "folders": [
     {
       "name": "workspace",
-      "path": "/home/istvan/workspace"
+      "path": "."
     },
     {
       "name": "projects/home_color_system",
-      "path": "../projects/home_color_system"
+      "path": "./projects/home_color_system"
       },
       {
         "name": "projects/music_player",
-        "path": "../projects/music_player"
+        "path": "./projects/music_player"
     }
   ],
   "settings": {

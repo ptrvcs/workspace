@@ -1,0 +1,29 @@
+{
+  "name": "istvan-isolated",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "root",
+  "containerUser": "root",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+  "workspaceFolder": "/workspace",
+  "mounts": [
+    "source=/home/istvan/projects/home_color_system,target=/workspace/projects/home_color_system,type=bind",
+    "source=/home/istvan/projects/music_player,target=/workspace/projects/music_player,type=bind",
+    "source=istvan-devcontainer-cache,target=/root/.cache,type=volume"
+  ],
+  "runArgs": [
+    "--cap-drop=ALL",
+    "--security-opt=no-new-privileges",
+    "--pids-limit=2048",
+    "--memory=8g"
+  ],
+  "updateRemoteUserUID": false,
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-vscode.cpptools",
+        "BazelBuild.vscode-bazel"
+      ]
+    }
+  }
+}

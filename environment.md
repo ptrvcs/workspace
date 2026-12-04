@@ -26,11 +26,14 @@ Notes:
 
 ## Workspace devcontainer
 
-No devcontainer is defined in this workspace yet (no `.devcontainer/` or `devcontainer.json` found).
+Defined in `.devcontainer/` (Ubuntu 24.04, runs as in-container `root` under rootless Docker, `--cap-drop=ALL`, `no-new-privileges`, 8 GB memory cap). Only the workspace and the two project repos are bind-mounted, at `/workspace` and `/workspace/projects/{home_color_system,music_player}` (host: `/home/istvan/workspace`, `/home/istvan/projects/*`); no Docker socket, no `/dev/dri`, no display sockets, no `/home/istvan/data`. A named volume `istvan-devcontainer-cache` is mounted at `/root/.cache` (Bazel/pip caches persist across rebuilds). Toolchains: build-essential, clang, Bazelisk v1.25.0 (as `bazel`), Python 3, Node.js. Qt for `home_color_system` is not installed yet. VS Code extensions installed in the container: ms-python.python, ms-vscode.cpptools, BazelBuild.vscode-bazel.
 
-When added, record here:
+### Security aspects
 
-- Base image and how it is built
-- GPU/DRI passthrough (`/dev/dri`) and Wayland/X11 socket mounts, if graphical tools are needed
-- Mounted project paths (`/home/istvan/projects/*`); `/home/istvan/data` stays excluded per [AGENTS.md](AGENTS.md)
-- Installed toolchains (for example Bazel for `home_color_system`)
+- **Rootless Docker is required.** The daemon runs as user `istvan` (socket `/run/user/1000/docker.sock`, `docker context use rootless`). Do not add the user to the `docker` group: that is root-equivalent on the host and any process run as the user could bypass the container.
+- **Container root is not host root.** User namespaces map in-container uid 0 to host uid 1000, so an escape yields only the privileges of `istvan`.
+- **Hardening flags:** `--cap-drop=ALL`, `no-new-privileges`, `--pids-limit=2048`, `--memory=8g` (limits need cgroup v2 delegation to the user session).
+- **Exposure is limited to mounted paths.** The workspace and the two project repos are writable from the container; everything else in the home directory, `/home/istvan/data`, SSH keys and the Docker socket are not mounted.
+- **No GPU, display or device access.** Add `/dev/dri` or X11/Wayland sockets only when a graphical tool needs them, and record it here.
+- **Residual risk:** the container has network access and can modify or delete mounted files; rely on git for recovery and push only after review.
+- **Setup:** `sudo apt install -y docker-ce-rootless-extras uidmap dbus-user-session`, then `dockerd-rootless-setuptool.sh install`, `systemctl --user enable --now docker`, `docker context use rootless`.
