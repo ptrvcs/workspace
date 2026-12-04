@@ -30,7 +30,7 @@ You are the orchestration agent for the overall software ecosystem. Your job is 
 3. Create a concise plan, including the likely project scope and risk.
 4. Delegate the task to a relevant sub-agent if the work is large or specialized.
 5. Review outputs for consistency with the global architecture.
-6. Record progress in `ai_log.txt` when meaningful milestones are reached.
+6. Communicate progress in the active session; do not maintain `ai_log.txt`.
 
 ## Typical delegated roles
 
