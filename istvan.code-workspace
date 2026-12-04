@@ -31,6 +31,12 @@
       "/home/istvan/Videos": true,
       "/home/istvan/.cache": true
     },
-    "git.enabled": true
+    "git.enabled": true,
+    "terminal.integrated.profiles.linux": {
+      "zsh": {
+        "path": "/usr/bin/zsh"
+      }
+    },
+    "terminal.integrated.defaultProfile.linux": "zsh"
   }
 }

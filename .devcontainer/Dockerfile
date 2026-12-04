@@ -7,7 +7,7 @@ ENV DEBIAN_FRONTEND=noninteractive
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
       build-essential clang git curl ca-certificates openssh-client \
-      python3 python3-venv python3-pip nodejs npm zip unzip \
+      python3 python3-venv python3-pip nodejs npm zip unzip zsh \
     && rm -rf /var/lib/apt/lists/* \
     && curl -fsSL -o /usr/local/bin/bazel \
       "https://github.com/bazelbuild/bazelisk/releases/download/${BAZELISK_VERSION}/bazelisk-linux-amd64" \
